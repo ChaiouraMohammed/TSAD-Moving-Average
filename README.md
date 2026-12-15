@@ -1,2 +1,4 @@
 # TSAD-Moving-Averages
-Moving average for TS analysis repo
+Practicing gmoving average on time series Moving average for TS analysis repo
+
+
